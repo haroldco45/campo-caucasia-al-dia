@@ -13,7 +13,7 @@ const T = {
     nav_hoy:'Hoy', nav_afiche:'El proyecto', nav_hallazgos:'Lo que encontramos', nav_secop:'SECOP', nav_preg:'Preguntas', nav_peticion:'Petición', actualizar:'Actualizar',
     hero_pildora:'Seguimiento ciudadano · Bajo Cauca antioqueño',
     hero_titulo:'¿El campo sí llegará más lejos?',
-    hero_sub:'La Alcaldía de Caucasia, LINTEC y la Empresa Generadora de Desarrollo Nacional anuncian un proyecto para las unidades productivas agroindustriales de las víctimas del conflicto. Aquí seguimos qué se prometió, cuánto vale, a quién le llega y si se cumple.',
+    hero_sub:'La Alcaldía de Caucasia, LINTEC y la Empresa Generadora de Desarrollo Nacional anuncian un proyecto para las unidades productivas agroindustriales de las víctimas del conflicto. En SECOP aparece como el proyecto BPIN 20251301010478 de El Bagre, Cáceres y Caucasia. Aquí seguimos qué se prometió, cuánto vale, a quién le llega y si se cumple.',
     hero_pie:'Foto: afiche oficial de la Alcaldía de Caucasia y fotos reales del Bajo Cauca.',
     reloj_antes:'Faltan para la socialización · Teatro Municipal', reloj_durante:'La socialización está ocurriendo ahora', reloj_despues:'Días de seguimiento desde la socialización',
     reloj_pie_antes:'Miércoles 9 de diciembre de 2026, de 9:00 a 11:00 a. m. (hora Colombia).',
@@ -68,7 +68,7 @@ const T = {
     nav_hoy:'Today', nav_afiche:'The project', nav_hallazgos:'What we found', nav_secop:'SECOP', nav_preg:'Questions', nav_peticion:'Petition', actualizar:'Refresh',
     hero_pildora:'Citizen watch · Bajo Cauca, Antioquia',
     hero_titulo:'Will the countryside really go further?',
-    hero_sub:'Caucasia City Hall, LINTEC and the National Development Company (EGDN) announce a project for agro-industrial businesses run by victims of the armed conflict. Here we track what was promised, how much it costs, who gets it and whether it happens.',
+    hero_sub:'Caucasia City Hall, LINTEC and the National Development Company (EGDN) announce a project for agro-industrial businesses run by victims of the armed conflict. On SECOP it is project BPIN 20251301010478 for El Bagre, Cáceres and Caucasia. Here we track what was promised, how much it costs, who gets it and whether it happens.',
     hero_pie:'Photo: official poster from Caucasia City Hall and real photos of the Bajo Cauca region.',
     reloj_antes:'Time left until the presentation · Municipal Theater', reloj_durante:'The presentation is happening now', reloj_despues:'Days of follow-up since the presentation',
     reloj_pie_antes:'Wednesday, December 9, 2026, 9:00 to 11:00 a.m. (Colombia time).',
@@ -382,7 +382,7 @@ const SECOP_SEMILLA = [
 function filaSecop(s) {
   return `<a class="sc rv ${s.caucasia ? 'caucasia' : ''}" href="${esc(s.url || 'https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index')}" target="_blank" rel="noopener">
     <time>${s.fecha ? fechaCorta(s.fecha) : ''}</time>
-    <div>${s.caucasia ? `<span class="etq">${t('se_cau')}</span>` : ''}<b>${esc(s.objeto)}</b><small>${esc([s.entidad, s.proveedor, s.lugar].filter(Boolean).join(' · '))}</small></div>
+    <div>${s.caucasia ? `<span class="etq">${t('se_cau')}</span>` : ''}<b>${esc(s.objeto.length > 320 ? s.objeto.slice(0, 320) + '…' : s.objeto)}</b><small>${esc([s.entidad, s.proveedor, s.lugar].filter(Boolean).join(' · '))}</small></div>
     <em>${pesosCortos(s.valor)}</em></a>`;
 }
 function pintarSecop() {
@@ -470,7 +470,7 @@ function pintarLinea() {
 }
 function pintarAutoridades() {
   if (!D.c) return;
-  $('#autoridades').innerHTML = D.c.autoridades.map(a => `<div class="reg rv"><h3>${esc(a.q)}</h3><div class="who">${esc(LANG === 'en' && a.en_who ? a.en_who : a.who)}</div><p>${esc(Tx(a))}</p></div>`).join('');
+  $('#autoridades').innerHTML = D.c.autoridades.map(a => `<div class="reg rv"><h3>${esc(a.q)}</h3><div class="who">${esc(LANG === 'en' && (a.who_en || a.en_who) ? (a.who_en || a.en_who) : a.who)}</div><p>${esc(Tx(a))}</p></div>`).join('');
   const f = FOTOS.rio || FOTOS.caucasia;
   if (f) $('#quienresponde').style.backgroundImage = `linear-gradient(135deg,rgba(12,26,17,.95),rgba(12,26,17,.86)),url('${f}')`;
 }
@@ -528,9 +528,9 @@ Asunto: Derecho de petición de información sobre el proyecto «Fortalecimiento
 
 Yo, ${f.nombre || '[Nombre completo]'}, identificado(a) con cédula de ciudadanía ${f.cc || '[Cédula]'}, ${soy}, en ejercicio del derecho fundamental de petición del artículo 23 de la Constitución Política y de la Ley 1755 de 2015 (incluido su artículo 32 frente a las personas jurídicas privadas que cumplen funciones o manejan recursos públicos), respetuosamente solicito la siguiente información, cada entidad dentro de su competencia:
 
-1. Nombre exacto, número del convenio o contrato y código BPIN del proyecto en Caucasia, con copia o enlace del expediente en SECOP II.
+1. Número del convenio o contrato con el que se ejecuta en Caucasia el proyecto «Implementación de estrategias que permitan mejorar la productividad, rentabilidad y sostenibilidad ambiental de las unidades productivas agroindustriales de población víctima de la violencia en los municipios de El Bagre, Cáceres y Caucasia», código BPIN 20251301010478, con copia o enlace del expediente en SECOP II. En particular, solicito confirmar si el convenio publicado por EGDN con el Centro Técnico Linda Rosas LINTEC S.A.S. el 14 de abril de 2026 por $44.908.279.144 corresponde a este proyecto, y conocer el objeto y el valor del contrato de operación logística con Prime Logistics S.A.S. por $4.804.720.855 (SECOP II, proceso CO1.NTC.10374671).
 
-2. Fuente de los recursos (Sistema General de Regalías, Presupuesto General de la Nación, Departamento, Municipio u otra), valor total del proyecto, valor destinado a Caucasia y aportes de cada parte.
+2. Fuente de los recursos (Sistema General de Regalías, Presupuesto General de la Nación, Departamento, Municipio u otra), valor total del proyecto, valor destinado a Caucasia frente a El Bagre y Cáceres, y aportes de cada parte, incluida la Alcaldía de Caucasia.
 
 3. Papel de cada organizador: quién contrata, quién ejecuta, quién opera en terreno, quién supervisa y quién hace la interventoría, con el nombre del supervisor o interventor.
 
