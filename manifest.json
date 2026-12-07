@@ -1,0 +1,14 @@
+{
+  "name": "Campo Caucasia al Día",
+  "short_name": "Campo Caucasia",
+  "description": "Seguimiento ciudadano al proyecto de unidades productivas agroindustriales para víctimas en Caucasia (Alcaldía, LINTEC y EGDN) — Vibras Positivas HM",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c1a11",
+  "theme_color": "#0c1a11",
+  "lang": "es-CO",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
