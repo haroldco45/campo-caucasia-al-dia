@@ -1,3 +1,50 @@
 [
- {"archivo": "img/campesino.jpg", "slot": "campesino", "titulo": "Afiche del proyecto", "autor": "Alcaldía de Caucasia (afiche oficial)", "licencia": "", "url": "https://www.instagram.com/alcaldiadecaucasia/"}
+ {
+  "archivo": "img/campesino.jpg",
+  "slot": "campesino",
+  "titulo": "Afiche del proyecto",
+  "autor": "Alcaldía de Caucasia (afiche oficial)",
+  "licencia": "",
+  "url": "https://www.instagram.com/alcaldiadecaucasia/"
+ },
+ {
+  "archivo": "img/cacao.jpg",
+  "slot": "cacao",
+  "titulo": "File:Theobroma cacao MHNT.BOT.2004.0.204.jpg",
+  "autor": "Roger Culos",
+  "licencia": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Theobroma_cacao_MHNT.BOT.2004.0.204.jpg"
+ },
+ {
+  "archivo": "img/campo.jpg",
+  "slot": "campo",
+  "titulo": "File:Cultivos de pancojer.jpg",
+  "autor": "HarveyQuintero",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cultivos_de_pancojer.jpg"
+ },
+ {
+  "archivo": "img/rio.jpg",
+  "slot": "rio",
+  "titulo": "File:El río Cauca.jpg",
+  "autor": "corazon de melon",
+  "licencia": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:El_r%C3%ADo_Cauca.jpg"
+ },
+ {
+  "archivo": "img/caucasia.jpg",
+  "slot": "caucasia",
+  "titulo": "File:Hospital César Uribe Piedrahita, Caucasia.jpg",
+  "autor": "E.S.E Hospital César Uribe Piedrahita",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Hospital_C%C3%A9sar_Uribe_Piedrahita,_Caucasia.jpg"
+ },
+ {
+  "archivo": "img/mercado.jpg",
+  "slot": "mercado",
+  "titulo": "File:Canasta de guayaba verde en la plaza de mercado Minorista de Medellín.jpg",
+  "autor": "TEspiral",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Canasta_de_guayaba_verde_en_la_plaza_de_mercado_Minorista_de_Medell%C3%ADn.jpg"
+ }
 ]
