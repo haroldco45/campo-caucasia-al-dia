@@ -17,9 +17,12 @@ const CONSULTAS = [
   [PROCESOS, { $q: 'LINTEC' }],
   [CONTRATOS, { $q: 'Linda Rosas' }],
   [PROCESOS, { $q: 'Caucasia unidades productivas' }],
-  [CONTRATOS, { $q: 'Caucasia unidades productivas' }]
+  [CONTRATOS, { $q: 'Caucasia unidades productivas' }],
+  [PROCESOS, { $q: '20251301010478' }],   // BPIN del proyecto de El Bagre, Cáceres y Caucasia
+  [CONTRATOS, { $q: '20251301010478' }]
 ];
-const PERTINENTE = /generadora de desarrollo|lintec|linda rosas|unidades? productiva|v[ií]ctima/i;
+const ORG = /generadora de desarrollo|lintec|linda rosas|20251301010478/i;
+const TEMA = /unidades? productiva|v[ií]ctima/i;
 const CAUCASIA = /caucasia|bajo cauca/i;
 
 const primero = (o, ...ks) => { for (const k of ks) { const v = o[k]; if (v !== undefined && v !== null && v !== '') return typeof v === 'object' ? (v.url || '') : String(v); } return ''; };
@@ -34,7 +37,8 @@ async function traer(ds, params) {
 }
 
 function normalizar(x, ds) {
-  const objeto = primero(x, 'descripci_n_del_procedimiento', 'objeto_del_contrato', 'descripcion_del_proceso', 'nombre_del_procedimiento', 'objeto_a_contratar');
+  const cands = ['descripci_n_del_procedimiento', 'objeto_del_contrato', 'descripcion_del_proceso', 'nombre_del_procedimiento', 'objeto_a_contratar'].map(k => String(x[k] || '')).filter(v => v && !/^no definido$/i.test(v));
+  const objeto = cands.sort((a, b) => b.length - a.length)[0] || '';
   const id = primero(x, 'id_del_proceso', 'id_contrato', 'referencia_del_proceso', 'referencia_del_contrato', 'proceso_de_compra');
   const entidad = primero(x, 'entidad', 'nombre_entidad');
   const proveedor = primero(x, 'nombre_del_proveedor', 'proveedor_adjudicado', 'nombre_del_adjudicador');
@@ -43,13 +47,13 @@ function normalizar(x, ds) {
   const lugar = [primero(x, 'ciudad', 'ciudad_entidad', 'ciudad_de_la_unidad_de'), primero(x, 'departamento', 'departamento_entidad')].filter(Boolean).join(', ');
   const url = primero(x, 'urlproceso', 'url_proceso');
   const texto = JSON.stringify(x);
-  return { id: `${ds}:${id || objeto.slice(0, 60)}`, fecha, objeto: objeto.slice(0, 400), entidad, proveedor, valor, lugar, url, caucasia: CAUCASIA.test(texto), pertinente: PERTINENTE.test(texto) };
+  return { id: `${ds}:${id || objeto.slice(0, 60)}`, fecha, objeto: objeto.replace(/\s+/g, ' ').trim().slice(0, 1200), entidad, proveedor, valor, lugar, url, caucasia: CAUCASIA.test(objeto), pertinente: ORG.test(texto) || (CAUCASIA.test(objeto) && TEMA.test(objeto)) };
 }
 
 async function main() {
   let previo = { items: [] };
   try { previo = JSON.parse(await readFile(ARCHIVO, 'utf8')); } catch {}
-  const mapa = new Map((previo.items || []).map(i => [i.id, i]));
+  const mapa = new Map(); // se rehace completo en cada corrida
   let ok = 0;
   for (const [ds, params] of CONSULTAS) {
     try {
