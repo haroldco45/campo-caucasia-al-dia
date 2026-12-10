@@ -1,6 +1,18 @@
 {
- "actualizado": "2026-12-09T18:23:34.306Z",
+ "actualizado": "2026-12-10T07:53:53.867Z",
  "items": [
+  {
+   "id": "p6dx-8zbt:CO1.REQ.11466360",
+   "fecha": "2026-12-02",
+   "objeto": "PRESTACIÓN DE SERVICIOS PARA REALIZAR EL APOYO A LA SUPERVISIÓN EN LA EJECUCIÓN DEL CCE-001-2026 PARA LA EJECUCIÓN DEL PROYECTO DENOMINADO IMPLEMENTACIÓN DE ESTRATEGIAS QUE PERMITAN MEJORAR LA PRODUCTIVIDAD, RENTABILIDAD, Y SOSTENIBILIDAD AMBIENTAL DE LAS UNIDADES PRODUCTIVAS AGROINDUSTRIALES DE POBLACIÓN VÍCTIMA DE LA VIOLENCIA EN LOS MUNICIPIOS DE EL BAGRE, CÁCERES, CAUCASIA CON CÓDIGO BPIN 20251301010478.",
+   "entidad": "EMPRESA GENERADORA DE DESARROLLO SEM SAS",
+   "proveedor": "FUNDECON BAQ",
+   "valor": 1158621750,
+   "lugar": "Bogotá, Distrito Capital de Bogotá",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11319050",
+   "caucasia": true,
+   "pertinente": true
+  },
   {
    "id": "jbjy-vk9h:CO1.PCCNTR.10180835",
    "fecha": "2026-11-12",
@@ -119,6 +131,30 @@
    "lugar": "Bogotá, Distrito Capital de Bogotá",
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2931805",
    "caucasia": true,
+   "pertinente": true
+  },
+  {
+   "id": "p6dx-8zbt:CO1.REQ.11466420",
+   "fecha": "2026-12-02",
+   "objeto": "PRESTACIÓN DE SERVICIOS PARA REALIZAR EL APOYO A LA SUPERVISIÓN EN LA EJECUCIÓN DEL CCE-002-2026 PARA LA EJECUCIÓN DEL PROYECTO DENOMINADO IMPLEMENTACIÓN DE ESTRATEGIAS QUE PERMITAN MEJORAR LA PRODUCTIVIDAD, RENTABILIDAD, Y SOSTENIBILIDAD AMBIENTAL DE LAS UNIDADES PRODUCTIVAS AGROINDUSTRIALES DE POBLACIÓN VÍCTIMA DE LA VIOLENCIA EN LOS MUNICIPIOS DE COLOSÓ, CHALÁN, MORROA, PALMITO, SAN JOSÉ DE TOLUVIEJO, SAN ONOFRE, OVEJAS, LOS PALMITOS CON CÓDIGO BPIN 20251301010275",
+   "entidad": "EMPRESA GENERADORA DE DESARROLLO SEM SAS",
+   "proveedor": "FUNDECON BAQ",
+   "valor": 836550000,
+   "lugar": "Bogotá, Distrito Capital de Bogotá",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11318727",
+   "caucasia": false,
+   "pertinente": true
+  },
+  {
+   "id": "p6dx-8zbt:CO1.REQ.11466404",
+   "fecha": "2026-12-02",
+   "objeto": "PRESTACIÓN DE SERVICIOS PARA REALIZAR EL APOYO A LA SUPERVISIÓN EN LA EJECUCIÓN DEL CCE-003-2026, PARA LA EJECUCIÓN DEL PROYECTO FORTALECIMIENTO DE LA PRODUCTIVIDAD Y LOS PROCESOS DE COMERCIALIZACIÓN DE LAS UNIDADES PRODUCTIVAS DE POBLACIÓN VÍCTIMA DE LA VIOLENCIA EN EL MUNICIPIO DE TIERRALTA CÓRDOBA , IDENTIFICADO CON CÓDIGO BPIN 20251301010277.",
+   "entidad": "EMPRESA GENERADORA DE DESARROLLO SEM SAS",
+   "proveedor": "FUNDECON BAQ",
+   "valor": 514943000,
+   "lugar": "Bogotá, Distrito Capital de Bogotá",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11318600",
+   "caucasia": false,
    "pertinente": true
   },
   {
