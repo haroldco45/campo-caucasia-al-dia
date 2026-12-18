@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T08:13:13.149Z",
+ "actualizado": "2026-12-18T15:18:19.064Z",
  "items": [
   {
    "id": "p6dx-8zbt:CO1.REQ.11466360",
@@ -131,6 +131,18 @@
    "lugar": "Bogotá, Distrito Capital de Bogotá",
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2931805",
    "caucasia": true,
+   "pertinente": true
+  },
+  {
+   "id": "p6dx-8zbt:CO1.REQ.11511976",
+   "fecha": "2026-12-14",
+   "objeto": "UNAR ESFUERZOS TÉCNICOS, ADMINISTRATIVOS Y FINANCIEROS ENTRE EL MUNICIPIO DE SAN JACINTO, BOLÍVAR, Y LAEMPRESA GENERADORA DE DESARROLLO NACIONAL S.E.M. S.A.S. PARA EJECUTAR LOS COMPONENTES DE DIAGNÓSTICO, FORMACIÓN, ACOMPAÑAMIENTO A PLANES DE NEGOCIO, IDENTIDAD DE MARCA Y ACCESO A MERCADOS DEL PROYEC FORTALECIMIENTO DELAS CAPACIDADES EN EMPRENDIMIENTO DE LAS MUJERES EMPRENDEDORAS EN ACTIVIDADES NO AGROPECUARIAS DE SAN JACINTO, BPIN 20241301010340, FINANCIADO CON RECURSOS DEL SGR-ASIGNACIÓN P",
+   "entidad": "ALCALDIA MUNICIPAL DE SAN JACINTO",
+   "proveedor": "EMPRESA GENERADORA DE DESARROLLO SEM SAS",
+   "valor": 4092560,
+   "lugar": "San Jacinto, Bolívar",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11364740",
+   "caucasia": false,
    "pertinente": true
   },
   {
