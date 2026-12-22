@@ -1,6 +1,18 @@
 {
- "actualizado": "2026-12-22T11:32:09.847Z",
+ "actualizado": "2026-12-22T18:14:54.828Z",
  "items": [
+  {
+   "id": "p6dx-8zbt:CO1.REQ.11535913",
+   "fecha": "2026-12-18",
+   "objeto": "Articular acciones para implementación de tecnología lechera a través de sistemas de ordeño mecánico con paneles solares fotovoltaicos en las unidades productivas ganaderas del municipio de Caucasia",
+   "entidad": "DEPARTAMENTO DE ANTIOQUIA//",
+   "proveedor": "No Definido",
+   "valor": 600000000,
+   "lugar": "Medellín, Antioquia",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387486",
+   "caucasia": true,
+   "pertinente": true
+  },
   {
    "id": "p6dx-8zbt:CO1.REQ.11466360",
    "fecha": "2026-12-02",
@@ -206,18 +218,6 @@
    "pertinente": true
   },
   {
-   "id": "p6dx-8zbt:CO1.REQ.11142848",
-   "fecha": "2026-10-01",
-   "objeto": "PRESTACIÓN DE SERVICIOS PARA LA GESTIÓN Y OPERACIÓN LOGÍSTICA REQUERIDA PARA LA EJECUCIÓN DEL PROYECTO IMPLEMENTACIÓN DE ESTRATEGIAS PARA EL MEJORAMIENTO DE LA PRODUCTIVIDAD Y LOS PROCESOS DE COMERCIALIZACIÓN DE UNIDADES PRODUCTIVAS AGROINDUSTRIALES DE POBLACIÓN VÍCTIMA DE LA VIOLENCIA EN EL MUNICIPIO PDET CANTAGALLO , IDENTIFICADO CON CÓDIGO BPIN 20261301010070.",
-   "entidad": "EMPRESA GENERADORA DE DESARROLLO SEM SAS",
-   "proveedor": "PRIME LOGISTICS S.A.S.",
-   "valor": 4804720855,
-   "lugar": "Bogotá, Distrito Capital de Bogotá",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10998028",
-   "caucasia": false,
-   "pertinente": true
-  },
-  {
    "id": "p6dx-8zbt:CO1.REQ.11143344",
    "fecha": "2026-10-01",
    "objeto": "PRESTACIÓN DE SERVICIOS PARA LA GESTIÓN Y OPERACIÓN LOGÍSTICA REQUERIDA PARA LA EJECUCIÓN DEL PROYECTO FORTALECIMIENTO A LAS ORGANIZACIONES DE TIPO PRODUCTIVAS DE COMERCIALIZACIÓN Y DE TRANSFORMACIÓN AGROINDUSTRIAL DE VÍCTIMAS DE LA VIOLENCIA DEL MUNICIPIO DE ARENAL , IDENTIFICADO CON CÓDIGO BPIN 20251301010989.",
@@ -226,6 +226,18 @@
    "valor": 4857994906,
    "lugar": "Bogotá, Distrito Capital de Bogotá",
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10998066",
+   "caucasia": false,
+   "pertinente": true
+  },
+  {
+   "id": "p6dx-8zbt:CO1.REQ.11142848",
+   "fecha": "2026-10-01",
+   "objeto": "PRESTACIÓN DE SERVICIOS PARA LA GESTIÓN Y OPERACIÓN LOGÍSTICA REQUERIDA PARA LA EJECUCIÓN DEL PROYECTO IMPLEMENTACIÓN DE ESTRATEGIAS PARA EL MEJORAMIENTO DE LA PRODUCTIVIDAD Y LOS PROCESOS DE COMERCIALIZACIÓN DE UNIDADES PRODUCTIVAS AGROINDUSTRIALES DE POBLACIÓN VÍCTIMA DE LA VIOLENCIA EN EL MUNICIPIO PDET CANTAGALLO , IDENTIFICADO CON CÓDIGO BPIN 20261301010070.",
+   "entidad": "EMPRESA GENERADORA DE DESARROLLO SEM SAS",
+   "proveedor": "PRIME LOGISTICS S.A.S.",
+   "valor": 4804720855,
+   "lugar": "Bogotá, Distrito Capital de Bogotá",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10998028",
    "caucasia": false,
    "pertinente": true
   },
